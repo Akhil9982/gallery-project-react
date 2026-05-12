@@ -1,16 +1,110 @@
-# React + Vite
+# Gallery Project React
+A modern and responsive image gallery application built using React and Vite.  
+This project focuses on reusable React components, clean UI design, dynamic rendering, and responsive gallery layouts.
+---
+## 🚀 Live Demo
+Add your deployed link here:
+https://akhil9982.github.io/gallery-project-react/
+---
+## 📌 Features
+- Responsive Image Gallery
+- Modern UI Design
+- Reusable React Components
+- Dynamic Rendering
+- Fast Development with Vite
+- Clean Component Structure
+- Mobile-Friendly Layout
+---
+## 🛠️ Tech Stack
+- React.js
+- Vite
+- JavaScript
+- CSS3
+- HTML5
+- TailwindCSS
+---
+## 📂 Folder Structure
+```bash
+gallery-project-react/
+│
+├── public/
+│
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── package.json
+├── vite.config.js
+└── README.md
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+⸻
 
-Currently, two official plugins are available:
+⚙️ Installation
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Clone the repository:
 
-## React Compiler
+git clone https://github.com/Akhil9982/gallery-project-react.git
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Navigate to the project folder:
 
-## Expanding the ESLint configuration
+cd gallery-project-react
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Install dependencies:
+
+npm install
+
+Run the development server:
+
+npm run dev
+
+⸻
+
+📦 Production Build
+
+npm run build
+
+Preview production build locally:
+
+npm run preview
+
+⸻
+
+🌐 Deployment
+
+This project can be deployed using:
+
+* GitHub Pages
+* Vercel
+* Netlify
+
+⸻
+
+🎯 Learning Objectives
+
+This project was built to practice:
+
+* React fundamentals
+* Component-based architecture
+* Dynamic UI rendering
+* Responsive design
+* Frontend project structuring
+* Modern Vite workflow
+
+⸻
+
+👨‍💻 Author
+
+Akhil Battula
+
+GitHub: https://github.com/Akhil9982
+
+LinkedIn: https://www.linkedin.com/in/akhilbattula/
+
+⸻
+
+📄 License
+
+This project is licensed under the MIT License.
